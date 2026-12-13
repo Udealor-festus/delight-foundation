@@ -19,7 +19,7 @@ const ROLLING_TABS = [
   { page: 'home',        href: 'index.html',       img: 'assets/img/tab_home.jpg',        title: 'Home',         text: 'Brightening the younger generation' },
   { page: 'about',       href: 'about.html',       img: 'assets/img/tab_about.jpg',       title: 'About Us',     text: 'Our story, founder and team' },
   { page: 'programs',    href: 'programs.html',    img: 'assets/img/tab_programs.jpg',    title: 'Our Programs', text: 'Faith, education and skills' },
-  { page: 'scholarship', href: 'scholarship.html', img: 'assets/img/tab_scholarship.jpg', title: 'Scholarship',  text: 'Who qualifies and how to apply' },
+  { page: 'scholarship', href: 'scholarship.html', img: 'assets/img/tab_scholarship.jpg', title: 'Scholarship',  text: '2026 applications closed' },
   { page: 'contact',     href: 'contact.html',     img: 'assets/img/tab_contact.jpg',     title: 'Contact',      text: 'Talk to us or partner with us' },
   { page: 'give',        href: 'give.html',        img: 'assets/img/tab_give.jpg',        title: 'Give',         text: 'Support a student from $25' }
 ];

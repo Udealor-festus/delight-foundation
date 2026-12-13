@@ -263,3 +263,50 @@ footer{background:var(--navy);color:#eaeaea;padding:54px 0 0;margin-top:10px;}
 @media(min-width:861px){
   .navlinks{display:flex!important;}
 }
+
+/* ===== 2026 applications closed ===== */
+.closed-banner{background:var(--gold);color:var(--navy);font-size:14.5px;font-weight:600;text-align:center;padding:10px 16px;line-height:1.5;}
+.closed-banner a{color:var(--navy);text-decoration:underline;font-weight:800;white-space:nowrap;}
+.btn-closed{background:#E3E0D6;color:#5f5b4f;cursor:not-allowed;}
+#whats-next{scroll-margin-top:84px;}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px;padding:0;list-style:none;counter-reset:step;}
+.steps li{counter-increment:step;background:#fff;border:1px solid var(--border);border-radius:16px;padding:22px 20px;box-shadow:0 10px 26px rgba(22,50,74,.06);}
+.steps li::before{content:counter(step);display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;font-family:'Baloo 2';font-weight:700;margin-bottom:12px;}
+.steps b{color:var(--navy);display:block;font-size:15.5px;}
+.steps span{color:var(--grey);font-size:13.5px;line-height:1.5;display:block;margin-top:6px;}
+.next-cycle{margin-top:30px;background:linear-gradient(120deg,var(--navy),var(--navy-light));border-radius:22px;padding:34px 38px;color:#fff;}
+.next-cycle .tiny{color:var(--gold);font-weight:800;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;}
+.next-cycle p{font-size:18px;font-weight:600;line-height:1.5;margin-top:8px;max-width:720px;}
+.next-cycle .sub{font-size:14px;color:#cfe6f5;margin-top:8px;}
+.next-cycle .cta-row{margin-top:20px;display:flex;gap:12px;flex-wrap:wrap;}
+.foot-grid .contact a.foot-social{color:var(--gold);font-weight:600;}
+
+/* Application numbers charts */
+.charts{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px;}
+.chart-panel{background:#fff;border:1px solid var(--border);border-radius:18px;padding:26px 24px;box-shadow:0 10px 26px rgba(22,50,74,.06);min-width:0;}
+.chart-panel:first-child{grid-column:1/-1;}
+.chart-panel h3{color:var(--navy);font-size:17.5px;font-weight:700;}
+.chart-note{color:var(--grey);font-size:13px;margin-top:2px;}
+.bars{list-style:none;padding:0;margin-top:16px;display:grid;gap:9px;}
+.bars li{display:grid;grid-template-columns:minmax(0,13em) 1fr 3.2em;align-items:center;gap:10px;font-size:13.5px;}
+.chart-panel:first-child .bars li{grid-template-columns:6.5em 1fr 3.2em;}
+.bar-name{color:var(--dark);line-height:1.3;}
+.bar-track{height:14px;background:var(--blue-soft);border-radius:7px;overflow:hidden;}
+.bar-fill{display:block;height:100%;background:var(--blue);border-radius:7px;}
+.bars li:first-child .bar-fill{background:var(--navy);}
+.chart-panel:first-child .bars li:first-child .bar-fill{background:var(--blue);}
+.chart-panel:first-child .bars li:nth-child(2) .bar-fill{background:var(--navy);}
+.bar-val{color:var(--navy);font-weight:700;font-variant-numeric:tabular-nums;text-align:right;}
+.chart-foot{color:var(--grey);font-size:12.5px;margin-top:14px;}
+@media(max-width:860px){
+  .steps{grid-template-columns:1fr 1fr;}
+  .charts{grid-template-columns:1fr;}
+  .next-cycle{padding:26px 22px;}
+}
+@media(max-width:520px){
+  .steps{grid-template-columns:1fr;}
+  .bars li{grid-template-columns:1fr 3.2em;row-gap:4px;}
+  .bars li .bar-name{grid-column:1/-1;}
+  .chart-panel:first-child .bars li{grid-template-columns:6.5em 1fr 3.2em;}
+  .chart-panel:first-child .bars li .bar-name{grid-column:auto;}
+}
